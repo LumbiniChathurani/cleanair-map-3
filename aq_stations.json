@@ -142672,24 +142672,24 @@
     {
         "source": "PurpleAir",
         "name": "FECT-Test run 4",
-        "pm25_10min": 51.0,
-        "aqi": 139,
+        "pm25_10min": 44.4,
+        "aqi": 123,
         "category": "Unhealthy for Sensitive Groups",
         "lat": 7.356376,
         "lon": 80.63145,
         "stationId": "purpleair_33495",
-        "fetchedAt": "2026-11-29T01:27:14Z"
+        "fetchedAt": "2026-11-29T09:02:51Z"
     },
     {
         "source": "PurpleAir",
         "name": "OSC Sensor 4",
-        "pm25_10min": 17.4,
-        "aqi": 62,
+        "pm25_10min": 25.7,
+        "aqi": 80,
         "category": "Moderate",
         "lat": 6.89273,
         "lon": 79.929695,
         "stationId": "purpleair_173211",
-        "fetchedAt": "2026-11-29T01:27:14Z"
+        "fetchedAt": "2026-11-29T09:02:51Z"
     },
     {
         "source": "WAQI",
