@@ -115537,6 +115537,11 @@
       "time": "2026-12-10T04:00:00Z",
       "aqi": 73,
       "source": "purpleair"
+    },
+    {
+      "time": "2026-12-10T20:00:00Z",
+      "aqi": 70,
+      "source": "purpleair"
     }
   ],
   "purpleair_173211": [
@@ -115623,6 +115628,11 @@
     {
       "time": "2026-12-10T04:00:00Z",
       "aqi": 71,
+      "source": "purpleair"
+    },
+    {
+      "time": "2026-12-10T20:00:00Z",
+      "aqi": 87,
       "source": "purpleair"
     }
   ],
