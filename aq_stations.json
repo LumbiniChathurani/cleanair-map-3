@@ -122,13 +122,13 @@
     {
         "source": "WAQI",
         "name": "Dambulla",
-        "aqi": 52,
+        "aqi": 35,
         "pm25": null,
-        "category": "Moderate",
+        "category": "Good",
         "lat": 7.862204,
         "lon": 80.64585,
         "stationId": "waqi_-562156",
-        "fetchedAt": "2026-12-13T02:41:47Z"
+        "fetchedAt": "2026-12-13T17:19:52Z"
     },
     {
         "source": "WAQI",
@@ -214,13 +214,13 @@
     {
         "source": "WAQI",
         "name": "Galle",
-        "aqi": 122,
+        "aqi": 120,
         "pm25": null,
         "category": "Unhealthy for Sensitive Groups",
         "lat": 6.0673976,
         "lon": 80.22565,
         "stationId": "waqi_-562177",
-        "fetchedAt": "2026-12-13T02:41:49Z"
+        "fetchedAt": "2026-12-13T17:19:44Z"
     },
     {
         "source": "WAQI",
@@ -369,13 +369,13 @@
     {
         "source": "WAQI",
         "name": "Jaffna",
-        "aqi": 0,
-        "pm25": 0,
-        "category": "Good",
+        "aqi": 114,
+        "pm25": null,
+        "category": "Unhealthy for Sensitive Groups",
         "lat": 9.737238,
         "lon": 80.019455,
         "stationId": "waqi_-562165",
-        "fetchedAt": "2026-12-13T02:41:48Z"
+        "fetchedAt": "2026-12-13T17:19:49Z"
     },
     {
         "source": "WAQI",
@@ -4376,7 +4376,7 @@
         "lat": 6.89273,
         "lon": 79.929695,
         "stationId": "waqi_-366169",
-        "fetchedAt": "2026-12-13T02:41:53Z"
+        "fetchedAt": "2026-12-13T17:19:38Z"
     },
     {
         "source": "WAQI",
@@ -89472,13 +89472,13 @@
     {
         "source": "WAQI",
         "name": "Hambantota",
-        "aqi": 50,
+        "aqi": 22,
         "pm25": null,
         "category": "Good",
         "lat": 6.1242557,
         "lon": 81.12618,
         "stationId": "waqi_-562249",
-        "fetchedAt": "2026-12-13T02:41:43Z"
+        "fetchedAt": "2026-12-13T17:19:55Z"
     },
     {
         "source": "WAQI",
@@ -176143,13 +176143,13 @@
     {
         "source": "WAQI",
         "name": "Kurunegala",
-        "aqi": 122,
+        "aqi": 133,
         "pm25": null,
         "category": "Unhealthy for Sensitive Groups",
         "lat": 7.493869,
         "lon": 80.367805,
         "stationId": "waqi_-2142904",
-        "fetchedAt": "2026-12-13T02:41:39Z"
+        "fetchedAt": "2026-12-13T17:19:51Z"
     },
     {
         "source": "WAQI",
@@ -176264,13 +176264,13 @@
     {
         "source": "WAQI",
         "name": "Kegalle",
-        "aqi": 65,
+        "aqi": 60,
         "pm25": null,
         "category": "Moderate",
         "lat": 7.253432,
         "lon": 80.34929,
         "stationId": "waqi_-2142901",
-        "fetchedAt": "2026-12-13T02:41:50Z"
+        "fetchedAt": "2026-12-13T17:19:40Z"
     },
     {
         "source": "WAQI",
@@ -274793,13 +274793,13 @@
     {
         "source": "WAQI",
         "name": "Galle Fort",
-        "aqi": 60,
+        "aqi": 34,
         "pm25": null,
-        "category": "Moderate",
+        "category": "Good",
         "lat": 6.027346,
         "lon": 80.21943,
         "stationId": "waqi_-3204838",
-        "fetchedAt": "2026-12-13T02:41:42Z"
+        "fetchedAt": "2026-12-13T17:19:43Z"
     },
     {
         "source": "WAQI",
@@ -286165,5 +286165,126 @@
         "lon": 80.029483,
         "stationId": "waqi_-3569452",
         "fetchedAt": "2026-12-13T02:41:53Z"
+    },
+    {
+        "source": "WAQI",
+        "name": "Ella",
+        "aqi": 54,
+        "pm25": null,
+        "category": "Moderate",
+        "lat": 6.8751,
+        "lon": 81.0475,
+        "stationId": "waqi_-3575629",
+        "fetchedAt": "2026-12-13T17:19:37Z"
+    },
+    {
+        "source": "WAQI",
+        "name": "Battaramulla",
+        "aqi": 121,
+        "pm25": null,
+        "category": "Unhealthy for Sensitive Groups",
+        "lat": 6.898,
+        "lon": 79.9223,
+        "stationId": "waqi_-3575656",
+        "fetchedAt": "2026-12-13T17:19:39Z"
+    },
+    {
+        "source": "WAQI",
+        "name": "Mullaitivu",
+        "aqi": 64,
+        "pm25": null,
+        "category": "Moderate",
+        "lat": 9.270252,
+        "lon": 80.814306,
+        "stationId": "waqi_-3575641",
+        "fetchedAt": "2026-12-13T17:19:41Z"
+    },
+    {
+        "source": "WAQI",
+        "name": "Jaffna",
+        "aqi": 113,
+        "pm25": null,
+        "category": "Unhealthy for Sensitive Groups",
+        "lat": 9.660709,
+        "lon": 80.029483,
+        "stationId": "waqi_-3575635",
+        "fetchedAt": "2026-12-13T17:19:42Z"
+    },
+    {
+        "source": "WAQI",
+        "name": "Rathnapura",
+        "aqi": 76,
+        "pm25": null,
+        "category": "Moderate",
+        "lat": 6.682721,
+        "lon": 80.398273,
+        "stationId": "waqi_-3575650",
+        "fetchedAt": "2026-12-13T17:19:45Z"
+    },
+    {
+        "source": "WAQI",
+        "name": "Chilaw",
+        "aqi": 67,
+        "pm25": null,
+        "category": "Moderate",
+        "lat": 7.572222,
+        "lon": 79.801601,
+        "stationId": "waqi_-3575638",
+        "fetchedAt": "2026-12-13T17:19:46Z"
+    },
+    {
+        "source": "WAQI",
+        "name": "Kilinochchi",
+        "aqi": 87,
+        "pm25": null,
+        "category": "Moderate",
+        "lat": 9.391753,
+        "lon": 80.405712,
+        "stationId": "waqi_-3575647",
+        "fetchedAt": "2026-12-13T17:19:47Z"
+    },
+    {
+        "source": "WAQI",
+        "name": "Mannar",
+        "aqi": 71,
+        "pm25": null,
+        "category": "Moderate",
+        "lat": 8.988006,
+        "lon": 79.907524,
+        "stationId": "waqi_-3575644",
+        "fetchedAt": "2026-12-13T17:19:48Z"
+    },
+    {
+        "source": "WAQI",
+        "name": "Akkaraipattu",
+        "aqi": 21,
+        "pm25": null,
+        "category": "Good",
+        "lat": 7.2314,
+        "lon": 81.8517,
+        "stationId": "waqi_-3574876",
+        "fetchedAt": "2026-12-13T17:19:50Z"
+    },
+    {
+        "source": "WAQI",
+        "name": "Anuradhapura",
+        "aqi": 65,
+        "pm25": null,
+        "category": "Moderate",
+        "lat": 8.334085,
+        "lon": 80.41487,
+        "stationId": "waqi_-3575632",
+        "fetchedAt": "2026-12-13T17:19:53Z"
+    },
+    {
+        "source": "WAQI",
+        "name": "Nilaveli Beach Trincomalee",
+        "aqi": 48,
+        "pm25": null,
+        "category": "Good",
+        "lat": 8.706122,
+        "lon": 81.188672,
+        "stationId": "waqi_-3575626",
+        "fetchedAt": "2026-12-13T17:19:54Z"
     }
 ]
