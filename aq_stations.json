@@ -722,65 +722,65 @@
         "source": "IQAir",
         "name": "Colombo",
         "nearest_station": "Colombo",
-        "aqi": 142,
-        "category": "Unhealthy for Sensitive Groups",
-        "timestamp": "2026-12-20T10:00:00.000Z",
+        "aqi": 163,
+        "category": "Unhealthy",
+        "timestamp": "2026-12-20T15:00:00.000Z",
         "main_pollutant": "p2",
         "lat": 6.9271,
         "lon": 79.8612,
-        "fetchedAt": "2026-12-20T10:37:33Z"
+        "fetchedAt": "2026-12-20T15:58:16Z"
     },
     {
         "stationId": "iqair_battaramulla_6.8990_79.9230",
         "source": "IQAir",
         "name": "Battaramulla",
         "nearest_station": "Battaramulla",
-        "aqi": 155,
+        "aqi": 163,
         "category": "Unhealthy",
-        "timestamp": "2026-12-20T10:00:00.000Z",
+        "timestamp": "2026-12-20T15:00:00.000Z",
         "main_pollutant": "p2",
         "lat": 6.899,
         "lon": 79.923,
-        "fetchedAt": "2026-12-20T10:37:34Z"
+        "fetchedAt": "2026-12-20T15:58:17Z"
     },
     {
         "stationId": "iqair_gampaha_7.0860_79.9990",
         "source": "IQAir",
         "name": "Gampaha",
         "nearest_station": "Gampaha",
-        "aqi": 130,
+        "aqi": 128,
         "category": "Unhealthy for Sensitive Groups",
-        "timestamp": "2026-12-20T10:00:00.000Z",
+        "timestamp": "2026-12-20T15:00:00.000Z",
         "main_pollutant": "p2",
         "lat": 7.086,
         "lon": 79.999,
-        "fetchedAt": "2026-12-20T10:37:35Z"
+        "fetchedAt": "2026-12-20T15:58:17Z"
     },
     {
         "stationId": "iqair_digana_7.2970_80.7600",
         "source": "IQAir",
         "name": "Digana",
         "nearest_station": "Digana",
-        "aqi": 68,
+        "aqi": 71,
         "category": "Moderate",
-        "timestamp": "2026-12-20T09:00:00.000Z",
+        "timestamp": "2026-12-20T15:00:00.000Z",
         "main_pollutant": "p2",
         "lat": 7.297,
         "lon": 80.76,
-        "fetchedAt": "2026-12-20T10:37:35Z"
+        "fetchedAt": "2026-12-20T15:58:18Z"
     },
     {
         "stationId": "iqair_anuradhapura_8.3114_80.4037",
         "source": "IQAir",
         "name": "Anuradhapura",
         "nearest_station": "Anuradhapura",
-        "aqi": 158,
+        "aqi": 165,
         "category": "Unhealthy",
-        "timestamp": "2026-12-20T10:00:00.000Z",
+        "timestamp": "2026-12-20T15:00:00.000Z",
         "main_pollutant": "p2",
         "lat": 8.3114,
         "lon": 80.4037,
-        "fetchedAt": "2026-12-20T10:37:36Z"
+        "fetchedAt": "2026-12-20T15:58:18Z"
     },
     {
         "stationId": "iqair_batticaloa_7.7170_81.7000",
@@ -800,52 +800,52 @@
         "source": "IQAir",
         "name": "Galle",
         "nearest_station": "Galle",
-        "aqi": 82,
-        "category": "Moderate",
-        "timestamp": "2026-12-20T10:00:00.000Z",
+        "aqi": 137,
+        "category": "Unhealthy for Sensitive Groups",
+        "timestamp": "2026-12-20T15:00:00.000Z",
         "main_pollutant": "p2",
         "lat": 6.0535,
         "lon": 80.221,
-        "fetchedAt": "2026-12-20T10:38:35Z"
+        "fetchedAt": "2026-12-20T15:59:26Z"
     },
     {
         "stationId": "iqair_kurunegala_7.4867_80.3647",
         "source": "IQAir",
         "name": "Kurunegala",
         "nearest_station": "Kurunegala",
-        "aqi": 132,
-        "category": "Unhealthy for Sensitive Groups",
-        "timestamp": "2026-12-20T10:00:00.000Z",
+        "aqi": 152,
+        "category": "Unhealthy",
+        "timestamp": "2026-12-20T15:00:00.000Z",
         "main_pollutant": "p2",
         "lat": 7.4867,
         "lon": 80.3647,
-        "fetchedAt": "2026-12-20T10:38:36Z"
+        "fetchedAt": "2026-12-20T15:59:27Z"
     },
     {
         "stationId": "iqair_ratnapura_6.6828_80.3992",
         "source": "IQAir",
         "name": "Ratnapura",
         "nearest_station": "Ratnapura",
-        "aqi": 103,
+        "aqi": 149,
         "category": "Unhealthy for Sensitive Groups",
-        "timestamp": "2026-12-20T10:00:00.000Z",
+        "timestamp": "2026-12-20T15:00:00.000Z",
         "main_pollutant": "p2",
         "lat": 6.6828,
         "lon": 80.3992,
-        "fetchedAt": "2026-12-20T10:38:37Z"
+        "fetchedAt": "2026-12-20T15:59:28Z"
     },
     {
         "stationId": "iqair_bandarawela_6.8289_80.9870",
         "source": "IQAir",
         "name": "Bandarawela",
         "nearest_station": "Bandarawela",
-        "aqi": 78,
-        "category": "Moderate",
-        "timestamp": "2026-12-20T03:00:00.000Z",
+        "aqi": 110,
+        "category": "Unhealthy for Sensitive Groups",
+        "timestamp": "2026-12-20T15:00:00.000Z",
         "main_pollutant": "p2",
         "lat": 6.8289,
         "lon": 80.987,
-        "fetchedAt": "2026-12-20T04:06:50Z"
+        "fetchedAt": "2026-12-20T15:59:28Z"
     },
     {
         "source": "WAQI",
@@ -231761,13 +231761,13 @@
         "source": "IQAir",
         "name": "Puttalam",
         "nearest_station": "Puttalam",
-        "aqi": 134,
-        "category": "Unhealthy for Sensitive Groups",
-        "timestamp": "2026-12-20T10:00:00.000Z",
+        "aqi": 156,
+        "category": "Unhealthy",
+        "timestamp": "2026-12-20T15:00:00.000Z",
         "main_pollutant": "p2",
         "lat": 8.0362,
         "lon": 79.8283,
-        "fetchedAt": "2026-12-20T10:38:37Z"
+        "fetchedAt": "2026-12-20T15:59:27Z"
     },
     {
         "source": "WAQI",
