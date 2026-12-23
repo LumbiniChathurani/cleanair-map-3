@@ -236,13 +236,13 @@
     {
         "source": "WAQI",
         "name": "Vavuniya",
-        "aqi": 149,
+        "aqi": 154,
         "pm25": null,
-        "category": "Unhealthy for Sensitive Groups",
+        "category": "Unhealthy",
         "lat": 8.761628,
         "lon": 80.49619,
         "stationId": "waqi_-562240",
-        "fetchedAt": "2026-12-23T14:48:03Z"
+        "fetchedAt": "2026-12-23T20:31:34Z"
     },
     {
         "source": "WAQI",
@@ -375,7 +375,7 @@
         "lat": 9.693556,
         "lon": 80.032776,
         "stationId": "waqi_-562165",
-        "fetchedAt": "2026-12-23T14:48:14Z"
+        "fetchedAt": "2026-12-23T20:31:36Z"
     },
     {
         "source": "WAQI",
@@ -4370,13 +4370,13 @@
     {
         "source": "WAQI",
         "name": "Perera Mawatha",
-        "aqi": 70,
+        "aqi": 82,
         "pm25": null,
         "category": "Moderate",
         "lat": 6.89273,
         "lon": 79.929695,
         "stationId": "waqi_-366169",
-        "fetchedAt": "2026-12-23T14:48:01Z"
+        "fetchedAt": "2026-12-23T20:31:38Z"
     },
     {
         "source": "WAQI",
@@ -89472,13 +89472,13 @@
     {
         "source": "WAQI",
         "name": "Hambantota",
-        "aqi": 96,
+        "aqi": 102,
         "pm25": null,
-        "category": "Moderate",
+        "category": "Unhealthy for Sensitive Groups",
         "lat": 6.1242557,
         "lon": 81.12618,
         "stationId": "waqi_-562249",
-        "fetchedAt": "2026-12-23T14:48:00Z"
+        "fetchedAt": "2026-12-23T20:31:44Z"
     },
     {
         "source": "WAQI",
@@ -176143,13 +176143,13 @@
     {
         "source": "WAQI",
         "name": "Kurunegala",
-        "aqi": 112,
+        "aqi": 145,
         "pm25": null,
         "category": "Unhealthy for Sensitive Groups",
         "lat": 7.493869,
         "lon": 80.367805,
         "stationId": "waqi_-2142904",
-        "fetchedAt": "2026-12-23T14:48:07Z"
+        "fetchedAt": "2026-12-23T20:31:33Z"
     },
     {
         "source": "WAQI",
@@ -176264,13 +176264,13 @@
     {
         "source": "WAQI",
         "name": "Kegalle",
-        "aqi": 151,
+        "aqi": 149,
         "pm25": null,
-        "category": "Unhealthy",
+        "category": "Unhealthy for Sensitive Groups",
         "lat": 7.253432,
         "lon": 80.34929,
         "stationId": "waqi_-2142901",
-        "fetchedAt": "2026-12-23T14:48:12Z"
+        "fetchedAt": "2026-12-23T20:31:43Z"
     },
     {
         "source": "WAQI",
@@ -177007,7 +177007,7 @@
         "lat": 7.293864,
         "lon": 80.64136,
         "stationId": "waqi_-1410997",
-        "fetchedAt": "2026-12-23T14:48:13Z"
+        "fetchedAt": "2026-12-23T20:31:42Z"
     },
     {
         "source": "WAQI",
@@ -286334,13 +286334,13 @@
     {
         "source": "WAQI",
         "name": "Nuwaraeliya",
-        "aqi": 67,
+        "aqi": 80,
         "pm25": null,
         "category": "Moderate",
         "lat": 6.9681544,
         "lon": 80.77159,
         "stationId": "waqi_-3361363",
-        "fetchedAt": "2026-12-23T14:48:06Z"
+        "fetchedAt": "2026-12-23T20:31:38Z"
     },
     {
         "source": "WAQI",
@@ -288738,7 +288738,7 @@
         "lat": 8.639678,
         "lon": 81.2028,
         "stationId": "waqi_-3648682",
-        "fetchedAt": "2026-12-23T14:48:02Z"
+        "fetchedAt": "2026-12-23T20:31:45Z"
     },
     {
         "source": "WAQI",
