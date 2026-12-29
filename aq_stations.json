@@ -142672,13 +142672,13 @@
     {
         "source": "PurpleAir",
         "name": "FECT-Test run 4",
-        "pm25_10min": 0.0,
-        "aqi": 0,
+        "pm25_10min": 1.5,
+        "aqi": 6,
         "category": "Good",
         "lat": 7.356376,
         "lon": 80.63145,
         "stationId": "purpleair_33495",
-        "fetchedAt": "2026-12-29T11:05:06Z"
+        "fetchedAt": "2026-12-29T18:44:16Z"
     },
     {
         "source": "PurpleAir",
@@ -142689,7 +142689,7 @@
         "lat": 6.89273,
         "lon": 79.929695,
         "stationId": "purpleair_173211",
-        "fetchedAt": "2026-12-29T11:05:07Z"
+        "fetchedAt": "2026-12-29T18:44:17Z"
     },
     {
         "source": "WAQI",
