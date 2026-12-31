@@ -116159,11 +116159,6 @@
   ],
   "purpleair_33495": [
     {
-      "time": "2026-12-23T21:00:00Z",
-      "aqi": 70,
-      "source": "purpleair"
-    },
-    {
       "time": "2026-12-24T01:00:00Z",
       "aqi": 68,
       "source": "purpleair"
@@ -116302,14 +116297,14 @@
       "time": "2026-12-30T19:00:00Z",
       "aqi": 3,
       "source": "purpleair"
+    },
+    {
+      "time": "2026-12-31T00:00:00Z",
+      "aqi": 0,
+      "source": "purpleair"
     }
   ],
   "purpleair_173211": [
-    {
-      "time": "2026-12-23T21:00:00Z",
-      "aqi": 81,
-      "source": "purpleair"
-    },
     {
       "time": "2026-12-24T01:00:00Z",
       "aqi": 89,
@@ -116447,6 +116442,11 @@
     },
     {
       "time": "2026-12-30T19:00:00Z",
+      "aqi": 81,
+      "source": "purpleair"
+    },
+    {
+      "time": "2026-12-31T00:00:00Z",
       "aqi": 81,
       "source": "purpleair"
     }
