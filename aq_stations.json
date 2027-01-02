@@ -122,13 +122,13 @@
     {
         "source": "WAQI",
         "name": "Dambulla",
-        "aqi": 150,
+        "aqi": 82,
         "pm25": null,
-        "category": "Unhealthy for Sensitive Groups",
+        "category": "Moderate",
         "lat": 7.862204,
         "lon": 80.64585,
         "stationId": "waqi_-562156",
-        "fetchedAt": "2027-01-02T03:15:02Z"
+        "fetchedAt": "2027-01-02T11:15:11Z"
     },
     {
         "source": "WAQI",
@@ -214,35 +214,35 @@
     {
         "source": "WAQI",
         "name": "Karapitiya",
-        "aqi": 121,
+        "aqi": 122,
         "pm25": null,
         "category": "Unhealthy for Sensitive Groups",
         "lat": 6.0673976,
         "lon": 80.22565,
         "stationId": "waqi_-562177",
-        "fetchedAt": "2027-01-02T03:15:00Z"
+        "fetchedAt": "2027-01-02T11:15:16Z"
     },
     {
         "source": "WAQI",
         "name": "Puttalam",
-        "aqi": 70,
+        "aqi": 86,
         "pm25": null,
         "category": "Moderate",
         "lat": 8.028199,
         "lon": 79.84147,
         "stationId": "waqi_-562201",
-        "fetchedAt": "2027-01-02T03:14:52Z"
+        "fetchedAt": "2027-01-02T11:15:20Z"
     },
     {
         "source": "WAQI",
         "name": "Vavuniya",
-        "aqi": 24,
+        "aqi": 150,
         "pm25": null,
-        "category": "Good",
+        "category": "Unhealthy for Sensitive Groups",
         "lat": 8.761628,
         "lon": 80.49619,
         "stationId": "waqi_-562240",
-        "fetchedAt": "2027-01-02T03:14:56Z"
+        "fetchedAt": "2027-01-02T11:15:13Z"
     },
     {
         "source": "WAQI",
@@ -369,13 +369,13 @@
     {
         "source": "WAQI",
         "name": "Jaffna",
-        "aqi": 86,
+        "aqi": 90,
         "pm25": null,
         "category": "Moderate",
         "lat": 9.693556,
         "lon": 80.032776,
         "stationId": "waqi_-562165",
-        "fetchedAt": "2027-01-02T03:14:53Z"
+        "fetchedAt": "2027-01-02T11:15:18Z"
     },
     {
         "source": "WAQI",
@@ -89472,13 +89472,13 @@
     {
         "source": "WAQI",
         "name": "Hambantota",
-        "aqi": 85,
+        "aqi": 72,
         "pm25": null,
         "category": "Moderate",
         "lat": 6.1242557,
         "lon": 81.12618,
         "stationId": "waqi_-562249",
-        "fetchedAt": "2027-01-02T03:14:50Z"
+        "fetchedAt": "2027-01-02T11:15:23Z"
     },
     {
         "source": "WAQI",
@@ -176264,13 +176264,13 @@
     {
         "source": "WAQI",
         "name": "Kegalle",
-        "aqi": 79,
+        "aqi": 86,
         "pm25": null,
         "category": "Moderate",
         "lat": 7.253432,
         "lon": 80.34929,
         "stationId": "waqi_-2142901",
-        "fetchedAt": "2027-01-02T03:14:49Z"
+        "fetchedAt": "2027-01-02T11:15:25Z"
     },
     {
         "source": "WAQI",
@@ -177001,13 +177001,13 @@
     {
         "source": "WAQI",
         "name": "Kandy",
-        "aqi": 111,
+        "aqi": 117,
         "pm25": null,
         "category": "Unhealthy for Sensitive Groups",
         "lat": 7.293864,
         "lon": 80.64136,
         "stationId": "waqi_-1410997",
-        "fetchedAt": "2027-01-02T03:14:55Z"
+        "fetchedAt": "2027-01-02T11:15:26Z"
     },
     {
         "source": "WAQI",
@@ -274793,13 +274793,13 @@
     {
         "source": "WAQI",
         "name": "Galle Fort",
-        "aqi": 68,
+        "aqi": 69,
         "pm25": null,
         "category": "Moderate",
         "lat": 6.027346,
         "lon": 80.21943,
         "stationId": "waqi_-3204838",
-        "fetchedAt": "2027-01-02T03:15:00Z"
+        "fetchedAt": "2027-01-02T11:15:19Z"
     },
     {
         "source": "WAQI",
@@ -286334,13 +286334,13 @@
     {
         "source": "WAQI",
         "name": "Nuwaraeliya",
-        "aqi": 43,
+        "aqi": 17,
         "pm25": null,
         "category": "Good",
         "lat": 6.9681544,
         "lon": 80.77159,
         "stationId": "waqi_-3361363",
-        "fetchedAt": "2027-01-02T03:14:54Z"
+        "fetchedAt": "2027-01-02T11:15:23Z"
     },
     {
         "source": "WAQI",
@@ -286741,13 +286741,13 @@
     {
         "source": "WAQI",
         "name": "Nallur",
-        "aqi": 45,
+        "aqi": 112,
         "pm25": null,
-        "category": "Good",
+        "category": "Unhealthy for Sensitive Groups",
         "lat": 9.674958,
         "lon": 80.02924,
         "stationId": "waqi_-3586819",
-        "fetchedAt": "2027-01-02T03:14:45Z"
+        "fetchedAt": "2027-01-02T11:15:17Z"
     },
     {
         "source": "WAQI",
@@ -288732,13 +288732,13 @@
     {
         "source": "WAQI",
         "name": "Trincomalee",
-        "aqi": 154,
+        "aqi": 150,
         "pm25": null,
-        "category": "Unhealthy",
+        "category": "Unhealthy for Sensitive Groups",
         "lat": 8.639678,
         "lon": 81.2028,
         "stationId": "waqi_-3648682",
-        "fetchedAt": "2027-01-02T03:14:50Z"
+        "fetchedAt": "2027-01-02T11:15:13Z"
     },
     {
         "source": "WAQI",
